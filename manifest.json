@@ -1,0 +1,20 @@
+{
+  "name": "SCADA Control PL1 & PL2 — Planta Ladrillera",
+  "short_name": "SCADA PL1-2",
+  "description": "Sala de Control SCADA, Confiabilidad, Horómetros PM, CAPEX y Programación Semanal S52 sincronizada con Google Sheets.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#090e1a",
+  "theme_color": "#090e1a",
+  "lang": "es-PE",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
